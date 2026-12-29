@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dokploy": {
+      "url": "http://127.0.0.1:47681/mcp",
+      "http_headers_helper": "/bin/cat \"$HOME/.config/ai-dokploy-plugin/headers.json\""
+    }
+  }
+}

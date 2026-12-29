@@ -1,0 +1,21 @@
+{
+  "name": "ai-dokploy-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.16"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:codex": "python3 test/codex.py"
+  },
+  "dependencies": {
+    "@dokploy/mcp": "0.30.7",
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "zod": "4.6.7"
+  },
+  "overrides": {
+    "@hono/node-server": "2.2.0"
+  }
+}

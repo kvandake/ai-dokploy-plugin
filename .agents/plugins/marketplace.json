@@ -1,0 +1,10 @@
+{
+  "name": "ai-dokploy",
+  "interface": { "displayName": "AI Dokploy" },
+  "plugins": [{
+    "name": "dokploy",
+    "source": { "source": "local", "path": "./plugins/dokploy" },
+    "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+    "category": "Developer Tools"
+  }]
+}

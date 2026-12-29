@@ -1,0 +1,3 @@
+interface:
+  display_name: "Deploy"
+  short_description: "Deploy and verify a Dokploy release"

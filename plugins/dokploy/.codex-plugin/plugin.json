@@ -1,0 +1,12 @@
+{
+  "name": "dokploy",
+  "version": "0.1.0",
+  "description": "Inspect Dokploy, deploy applications and diagnose releases through one local MCP service.",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Dokploy",
+    "shortDescription": "Deploy and troubleshoot services on Dokploy",
+    "category": "Developer Tools"
+  }
+}

@@ -1,0 +1,3 @@
+interface:
+  display_name: "Deploy Debug"
+  short_description: "Diagnose Dokploy build and runtime failures"
